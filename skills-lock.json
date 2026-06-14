@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "upbit": {
+      "source": "upbit-official/upbit-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/upbit/upbit/SKILL.md",
+      "computedHash": "9986d885d6c609ad1a0ec11e663b86806caa508dcd1aa7e4940eff6cc56694a7"
+    }
+  }
+}
