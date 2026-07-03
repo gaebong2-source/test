@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>캡처 블로그 작성기 · 설정</title>
+    <style>
+      body {
+        font-family: -apple-system, "Segoe UI", "Malgun Gothic", sans-serif;
+        max-width: 520px;
+        margin: 40px auto;
+        padding: 0 20px;
+        color: #1f2937;
+      }
+      h1 { font-size: 18px; }
+      label { display: block; margin: 18px 0 6px; font-weight: 600; font-size: 14px; }
+      input, select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+      .hint { font-size: 12px; color: #6b7280; margin-top: 6px; }
+      .hint a { color: #2563eb; }
+      button {
+        margin-top: 22px;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 8px;
+        background: #2563eb;
+        color: #fff;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      #saved { color: #059669; margin-left: 10px; font-size: 13px; }
+      .hidden { display: none; }
+    </style>
+  </head>
+  <body>
+    <h1>⚙️ 설정</h1>
+
+    <label for="apiKey">Anthropic API 키</label>
+    <input id="apiKey" type="password" placeholder="sk-ant-..." autocomplete="off" />
+    <div class="hint">
+      키는 이 브라우저에만 로컬 저장됩니다(외부 전송 없음). 발급:
+      <a href="https://console.anthropic.com/settings/keys" target="_blank">console.anthropic.com</a>
+    </div>
+
+    <label for="model">모델</label>
+    <select id="model">
+      <option value="claude-opus-4-8">Claude Opus 4.8 (가장 뛰어남)</option>
+      <option value="claude-sonnet-5">Claude Sonnet 5 (빠르고 경제적)</option>
+      <option value="claude-haiku-4-5">Claude Haiku 4.5 (가장 저렴)</option>
+    </select>
+
+    <div>
+      <button id="save">저장</button>
+      <span id="saved" class="hidden">저장됨 ✓</span>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>

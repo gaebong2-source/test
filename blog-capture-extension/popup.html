@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>캡처 블로그 작성기</title>
+  </head>
+  <body>
+    <header>
+      <h1>📸 캡처 블로그 작성기</h1>
+      <button id="openOptions" class="link" title="설정">⚙️</button>
+    </header>
+
+    <div id="noKey" class="banner hidden">
+      API 키가 없습니다. <a href="#" id="goOptions">옵션에서 키를 저장</a>하세요.
+    </div>
+
+    <section class="controls">
+      <label>
+        톤
+        <select id="tone">
+          <option value="친근하고 읽기 편한">친근한</option>
+          <option value="전문적이고 정보 전달 중심의">전문적</option>
+          <option value="유머러스하고 가벼운">유머러스</option>
+          <option value="담백하고 간결한">담백한</option>
+        </select>
+      </label>
+      <label>
+        분량
+        <select id="length">
+          <option value="짧게(400~600자)">짧게</option>
+          <option value="중간(800~1200자)" selected>중간</option>
+          <option value="길게(1500자 이상)">길게</option>
+        </select>
+      </label>
+    </section>
+
+    <button id="generate" class="primary">캡처 &amp; 블로그 작성</button>
+
+    <div id="status" class="status hidden"></div>
+
+    <div id="result" class="result hidden">
+      <img id="shot" alt="캡처 미리보기" />
+      <textarea id="blog" spellcheck="false"></textarea>
+      <div class="actions">
+        <button id="copy">복사</button>
+        <button id="download">.md 저장</button>
+        <button id="regen" class="ghost">다시 작성</button>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
